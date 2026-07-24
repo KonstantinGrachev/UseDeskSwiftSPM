@@ -17,7 +17,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/KonstantinGrachev/TextureSPM.git",
-            exact: Version(3, 3, 0)
+            exact: Version(3, 3, 1)
         ),
         .package(url: "https://github.com/Alamofire/Alamofire.git", from: "5.10.2"),
         .package(url: "https://github.com/socketio/socket.io-client-swift.git", from: "16.1.0"),
@@ -30,6 +30,7 @@ let package = Package(
             name: "UseDesk_SDK_Swift",
             dependencies: [
                 .product(name: "AsyncDisplayKit", package: "TextureSPM"),
+                .product(name: "TextureBootstrap", package: "TextureSPM"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SocketIO", package: "socket.io-client-swift"),
                 .product(name: "MarkdownKit", package: "MarkdownKit"),

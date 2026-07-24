@@ -1,13 +1,13 @@
 {
-  "originHash" : "b74e29e5d29f734a184fe25488e34b241ee462bb8dac7a34fb58562dc34e67e0",
+  "originHash" : "000d232fe1d36fa04369c290a5ef1e81d4dec23fa3b8223a6bfc216fca075f30",
   "pins" : [
     {
       "identity" : "alamofire",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Alamofire/Alamofire.git",
       "state" : {
-        "revision" : "e938f8c66708e7352fc7e3512647fa54255b267a",
-        "version" : "5.11.2"
+        "revision" : "7595cbcf59809f9977c5f6378500de2ad73b7ddb",
+        "version" : "5.12.0"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/scinfu/SwiftSoup.git",
       "state" : {
-        "revision" : "6c7915e16f729857aec3e99068c361e58a00ed68",
-        "version" : "2.13.4"
+        "revision" : "8d6ad267714cac3ae747cefdd21f7a6665006e1f",
+        "version" : "2.13.7"
       }
     },
     {
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/KonstantinGrachev/TextureSPM.git",
       "state" : {
-        "revision" : "5e29249116c0b0aefd1d2c432eb56c1aabab7240",
-        "version" : "3.3.0"
+        "revision" : "85cb4ae043ada1597fda37866e9fc6fd4ca97843",
+        "version" : "3.3.1"
       }
     }
   ],

@@ -7,8 +7,14 @@ import SocketIO
 import UserNotifications
 import Reachability
 import CoreTelephony
+import TextureBootstrap
 
 public class UseDeskSDK: NSObject {
+    @MainActor
+    public static func initializeTexture() {
+        TextureBootstrap.initializeOnMainThread()
+    }
+
     @objc public var newMessageBlock: UDMessageBlock?
     @objc public var newMessageWithGUIBlock: UDMessageBlock?
     @objc public var connectBlock: UDConnectBlock?
